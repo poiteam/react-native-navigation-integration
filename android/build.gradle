@@ -40,12 +40,12 @@ allprojects {
             }
             credentials {
                 username = 'mapbox'
-                password = "sk.eyJ1IjoicG9pLXBhc2FiYWhjZSIsImEiOiJja2loZ3A0MXAwZHI5MnZvZ3h5MWZsanB2In0.zs5YqcUb9ZuCWqJVTXx0_A"
+                password = "YOUR_MAPBOX_DOWNLOADS_TOKEN"
             }
         }
         maven {
             url "https://jitpack.io"
-            credentials { username = "jp_rqqqj7aosvrlgngq90ptakqqua" }
+            credentials { username = "YOUR_JITPACK_TOKEN" }
         }
     }
 }
